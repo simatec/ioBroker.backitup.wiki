@@ -1,4 +1,4 @@
-![Logo](img/backitup.png)
+![Logo](https://github.com/simatec/ioBroker.backitup/blob/master/docs/de/img/backitup.png)
 # ioBroker.backitup
 
 ![Number of Installations](http://iobroker.live/badges/backitup-installed.svg)
@@ -67,9 +67,8 @@ Ist dieser Reiter im Tab-Menü der Admin-Oberfläche aktiv, kann Backitup direkt
 Dort stehen Informationen zu den erstellten Backups zur Verfügung, es können Backups erstellt werden und es besteht die Möglichkeit einen Restore des Backups auszuführen.
 
 ![adminTab](https://github.com/simatec/ioBroker.backitup/blob/master/docs/de/img/adminTab.png)
-
-![adminTabRestore](docs/de/img/adminTabRestore.png)
-![adminTabInfo](img/adminTabInfo.png)
+![adminTabRestore](https://github.com/simatec/ioBroker.backitup/blob/master/docs/de/img/adminTabRestore.png)
+![adminTabInfo](https://github.com/simatec/ioBroker.backitup/blob/master/docs/de/img/adminTabInfo.png)
 
 
 ---
