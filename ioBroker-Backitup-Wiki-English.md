@@ -17,39 +17,6 @@
 
 **************************************************************************************************************
 
-# Content
-* [Basic](#basic)
-* [Dependencies](#Dependencies)
-* [Use and operation](#Use-and-operation)
-* [Backup types](#Backup-types)
-    * [ioBroker Backup](#ioBroker-Backup)
-    * [CCU Backup (Homematic)](#CCU-Backup-(Homematic))
-    * [Mysql-Backup](#Mysql-backup)
-    * [Redis-Backup](#Redis-backup)
-    * [InfluxDB-Backup](#InfluxDB-backup)
-    * [PostgreSQL backup](#PostgreSQL-backup)
-    * [Javascript-Backup](#Javascript-backup)
-    * [Jarvis backup](#Jarvis-backup)
-    * [Zigbee backup](#Zigbee-backup)
-    * [Grafana backup](#Grafana-backup)
-    * [Grafana backup](#Yahka-backup)
-* [Storage options](#Storage-options)
-     * [CIFS](#CIFS)
-     * [NFS](#NFS)
-     * [FTP](#FTP)
-     * [Copy](#Copy)
-     * [Dropbox](#Dropbox)
-     * [Google Drive](#Google-Drive)
-     * [WebDAV](#WebDAV)
-* [Multihost support](#Multihost-support)
-* [Docker support](#Docker-support)
-* [Usage](#usage)
-* [Notifications](#notifications)
-* [Restore](#Restore)
-* [Troubleshooting](#troubleshooting)
-* [Errors / solutions encountered](#Errors-/-solutions-encountered)
-
----
 
 # Basics
 Backitup is a backup solution with which the cyclical backup of an IoBroker installation and a Homematic CCU is possible.
