@@ -16,7 +16,7 @@ Nach dem Restore startet euer iobroker neu und ab da übernimmt die Installation
 
 Backitup hat nach dem Start des iobrokers keinerlei Einfluss auf die Wiederherstellung. Dies passiert alles im Hintergrund und übernimmt der js-controller anhand der wiederhergestellten Informationen in den States und Objects.
 
-### [zurück](#Inhalt)
+
 ---
 
 # Abhängigkeiten
@@ -37,7 +37,7 @@ Backitup hat nach dem Start des iobrokers keinerlei Einfluss auf die Wiederherst
     - [Installationsanleitung InfluxDB 2.x](https://docs.influxdata.com/influxdb/v2.1/install/)
     - [Installationsanleitung Influx-CLI für 2.x](https://docs.influxdata.com/influxdb/v2.1/tools/influx-cli/?t=Linux)
 
-### [zurück](#Inhalt)
+
 ---
 
 # Benutzung und Bedienung
@@ -50,7 +50,7 @@ Dort stehen Informationen zu den erstellten Backups zur Verfügung, es können B
 ![adminTabRestore](img/adminTabRestore.png)
 ![adminTabInfo](img/adminTabInfo.png)
 
-### [zurück](#Inhalt)
+
 ---
 
 # Backuptypen
@@ -168,7 +168,7 @@ Der Api-Key kann unter ***"Configuration → API Keys"*** erstellt werden.
 Dieses separat einstellbare Backup wird sofern es aktiviert ist, bei jedem Backup ioBroker erstellt und nach Ablauf der angegebenen Vorhaltezeit auch gelöscht. FTP oder CIFS sind für dieses Backup ebenfalls gültig sofern bei den anderen IoBroker-Backup-Typen eingestellt.<br><br>
 Es werden alle Systemeinstellungen und Geräteeinstellungen von Homkit gesichert.
 
-### [zurück](#Inhalt)
+
 ---
 
 # Speicher-Optionen
@@ -229,7 +229,7 @@ Um eine Verbindung aufbauen zu können, muss der Hostname der Cloud alle Sicherh
 > Beispiel URL: "https://example.com/remote.php/dav/files/username/"<br><br>
 Eine Verbindung mit lokaler IP-Adresse ist nur möglich, wenn die Option "Nur signierte Zertifikate zulassen" deaktiviert ist.
 
-### [zurück](#Inhalt)
+
 ---
 
 # Multihost Unterstützung
@@ -253,7 +253,7 @@ Die Speicherorte für die einzelnen Backups können auf jedem Slave frei konfigu
 Bei Systemen mit begrenzten RAM kann der Backitup Master die Slave Instanzen für den Backupprozess automatisch starten und im Anschluss wieder stoppen.<br>
 Diese Option ist im Menü konfigurierbar. 
 
-### [zurück](#Inhalt)
+
 ---
 
 # Docker Unterstützung
@@ -261,7 +261,7 @@ Ab Version 2.2.0 wird das Backup und der Restore im offizielen Docker-Container 
 Da im Docker keine Datenbanksysteme installiert werden sollten, werden Backups sämtlicher Datenbanken nicht unterstützt und sind bei einem erkannten Docker-Container nicht auswählbar.<br>
 Die Unterstützung für Backitup wird im offizielen iobroker Docker Container ab Version v5.2.0-beta4 unterstützt.
 
-### [zurück](#Inhalt)
+
 ---
 
 # Verwendung
@@ -318,7 +318,7 @@ Syntax: {BackitupInstanz.history.html}
 
 Syntax: {wert: <BackitupInstanz>.oneClick.<Auslösetrigger>; wert === "true" || wert === true ? "Text während der Backuperstellung" : "Standard-Text"}
 
-### [zurück](#Inhalt)
+
 ---
 
 # Benachichtigungen
@@ -331,7 +331,7 @@ Syntax: {wert: <BackitupInstanz>.oneClick.<Auslösetrigger>; wert === "true" || 
    * Whatsapp
    * Signal
 
-### [zurück](#Inhalt)
+
 ---
 
 # Restore
@@ -378,13 +378,13 @@ Eine detailierte Anleitung zum Restore mit Backitup und auch zum manuellen Resto
     - Den Befehl:“reboot“ auf der Raspberrymatic ausführen um den PI neu zu starten
     - Alternativ kann das Backup natürlich auch wie gewohnt über das Webinterface wieder hergestellt werden.
 
-### [zurück](#Inhalt)
+
 ---
 
 # Fehlersuche
     Um Fehler zu loggen, muss Backitup in unter dem IoBroker Reiter Instanzen auf Log-Stufe "debug" gestellt werden.
 
-### [zurück](#Inhalt)
+
 --- 
 
 # Aufgetretene Fehler / Lösungen:
@@ -421,5 +421,5 @@ Hier eine Liste der bisher aufgetretenen Probleme und deren Lösungen sofern vor
 
 8.  Wenn eine Fritzbox als NAS mit einer Firmware >= 7.21 verwendet wird, sollten in Backitup die SMB-Einstellungen auf "3.1.1" eingestellt und die Option "noserverino" aktiviert werden.
 
-### [zurück](#Inhalt)
+
 ---
