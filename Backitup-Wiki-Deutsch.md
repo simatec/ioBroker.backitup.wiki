@@ -66,8 +66,9 @@ Für die tägliche Arbeit und Bedienung von Backitup steht im Admin-Tab ein Reit
 Ist dieser Reiter im Tab-Menü der Admin-Oberfläche aktiv, kann Backitup direkt über den Reiter in der linken Tab-Leiste des iobrokers bedient werden.<br><br>
 Dort stehen Informationen zu den erstellten Backups zur Verfügung, es können Backups erstellt werden und es besteht die Möglichkeit einen Restore des Backups auszuführen.
 
-![adminTab](img/adminTab.png)
-![adminTabRestore](img/adminTabRestore.png)
+![adminTab](https://github.com/simatec/ioBroker.backitup/blob/master/docs/de/img/adminTab.png)
+
+![adminTabRestore](docs/de/img/adminTabRestore.png)
 ![adminTabInfo](img/adminTabInfo.png)
 
 
