@@ -1,5 +1,4 @@
 ![Logo](https://github.com/simatec/ioBroker.backitup/blob/master/docs/de/img/backitup.png)
-# ioBroker.backitup
 
 ![Number of Installations](http://iobroker.live/badges/backitup-installed.svg)
 ![Number of Installations](http://iobroker.live/badges/backitup-stable.svg)
