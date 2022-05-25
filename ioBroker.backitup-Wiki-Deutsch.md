@@ -57,6 +57,7 @@ _[Zurück zum Anfang](#top)_
     - [Installationsanleitung InfluxDB 2.x](https://docs.influxdata.com/influxdb/v2.1/install/)
     - [Installationsanleitung Influx-CLI für 2.x](https://docs.influxdata.com/influxdb/v2.1/tools/influx-cli/?t=Linux)
 
+_[Zurück zum Anfang](#top)_
 
 ---
 
@@ -70,6 +71,7 @@ Dort stehen Informationen zu den erstellten Backups zur Verfügung, es können B
 ![adminTabRestore](https://github.com/simatec/ioBroker.backitup/blob/master/docs/de/img/adminTabRestore.png)
 ![adminTabInfo](https://github.com/simatec/ioBroker.backitup/blob/master/docs/de/img/adminTabInfo.png)
 
+_[Zurück zum Anfang](#top)_
 
 ---
 
@@ -188,6 +190,7 @@ Der Api-Key kann unter ***"Configuration → API Keys"*** erstellt werden.
 Dieses separat einstellbare Backup wird sofern es aktiviert ist, bei jedem Backup ioBroker erstellt und nach Ablauf der angegebenen Vorhaltezeit auch gelöscht. FTP oder CIFS sind für dieses Backup ebenfalls gültig sofern bei den anderen IoBroker-Backup-Typen eingestellt.<br><br>
 Es werden alle Systemeinstellungen und Geräteeinstellungen von Homkit gesichert.
 
+_[Zurück zum Anfang](#top)_
 
 ---
 
@@ -249,6 +252,7 @@ Um eine Verbindung aufbauen zu können, muss der Hostname der Cloud alle Sicherh
 > Beispiel URL: "https://example.com/remote.php/dav/files/username/"<br><br>
 Eine Verbindung mit lokaler IP-Adresse ist nur möglich, wenn die Option "Nur signierte Zertifikate zulassen" deaktiviert ist.
 
+_[Zurück zum Anfang](#top)_
 
 ---
 
@@ -273,6 +277,7 @@ Die Speicherorte für die einzelnen Backups können auf jedem Slave frei konfigu
 Bei Systemen mit begrenzten RAM kann der ioBroker.backitup Master die Slave Instanzen für den Backupprozess automatisch starten und im Anschluss wieder stoppen.<br>
 Diese Option ist im Menü konfigurierbar. 
 
+_[Zurück zum Anfang](#top)_
 
 ---
 
@@ -281,6 +286,7 @@ Ab Version 2.2.0 wird das Backup und der Restore im offizielen Docker-Container 
 Da im Docker keine Datenbanksysteme installiert werden sollten, werden Backups sämtlicher Datenbanken nicht unterstützt und sind bei einem erkannten Docker-Container nicht auswählbar.<br>
 Die Unterstützung für ioBroker.backitup wird im offizielen iobroker Docker Container ab Version v5.2.0-beta4 unterstützt.
 
+_[Zurück zum Anfang](#top)_
 
 ---
 
@@ -338,6 +344,7 @@ Syntax: {BackitupInstanz.history.html}
 
 Syntax: {wert: <BackitupInstanz>.oneClick.<Auslösetrigger>; wert === "true" || wert === true ? "Text während der Backuperstellung" : "Standard-Text"}
 
+_[Zurück zum Anfang](#top)_
 
 ---
 
@@ -351,6 +358,7 @@ Syntax: {wert: <BackitupInstanz>.oneClick.<Auslösetrigger>; wert === "true" || 
    * Whatsapp
    * Signal
 
+_[Zurück zum Anfang](#top)_
 
 ---
 
@@ -398,6 +406,7 @@ Eine detailierte Anleitung zum Restore mit ioBroker.backitup und auch zum manuel
     - Den Befehl:“reboot“ auf der Raspberrymatic ausführen um den PI neu zu starten
     - Alternativ kann das Backup natürlich auch wie gewohnt über das Webinterface wieder hergestellt werden.
 
+_[Zurück zum Anfang](#top)_
 
 ---
 
@@ -441,5 +450,6 @@ Hier eine Liste der bisher aufgetretenen Probleme und deren Lösungen sofern vor
 
 8.  Wenn eine Fritzbox als NAS mit einer Firmware >= 7.21 verwendet wird, sollten in ioBroker.backitup die SMB-Einstellungen auf "3.1.1" eingestellt und die Option "noserverino" aktiviert werden.
 
+_[Zurück zum Anfang](#top)_
 
 ---
