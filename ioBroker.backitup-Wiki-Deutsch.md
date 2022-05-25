@@ -35,7 +35,7 @@ Nach dem Restore startet euer iobroker neu und ab da übernimmt die Installation
 
 ioBroker.backitup hat nach dem Start des iobrokers keinerlei Einfluss auf die Wiederherstellung. Dies passiert alles im Hintergrund und übernimmt der js-controller anhand der wiederhergestellten Informationen in den States und Objects.
 
-*** [Zum Anfang](#Grundlegendes) ***
+_[Zurück zum Anfang](#Grundlegendes)_
 
 ---
 
