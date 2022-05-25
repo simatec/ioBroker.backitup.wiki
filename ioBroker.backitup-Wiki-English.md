@@ -36,6 +36,7 @@ After the restore, your iobroker restarts and from there the js-controller takes
 
 ioBroker.backitup has no effect whatsoever on the recovery after the iobroker has started. This all happens in the background and the js-controller takes over based on the restored information in the States and Objects.
 
+_[Back to top](#top)_
 
 ---
 
@@ -57,6 +58,7 @@ ioBroker.backitup has no effect whatsoever on the recovery after the iobroker ha
      - [Installation instructions InfluxDB 2.x](https://docs.influxdata.com/influxdb/v2.1/install/)
      - [Installation instructions Influx-CLI für 2.x](https://docs.influxdata.com/influxdb/v2.1/tools/influx-cli/?t=Linux)
 
+_[Back to top](#top)_
 
 ---
 
@@ -70,6 +72,7 @@ Information on the backups made is available there, backups can be made and the 
 ![adminTabRestore](https://github.com/simatec/ioBroker.backitup/blob/master/docs/en/img/adminTabRestore.png)
 ![adminTabInfo](https://github.com/simatec/ioBroker.backitup/blob/master/docs/en/img/adminTabInfo.png)
 
+_[Back to top](#top)_
 
 ---
 
@@ -187,6 +190,7 @@ The API key can be created under ***"Configuration → API Keys"***.
 If activated, this separately adjustable backup is created with every ioBroker backup and is also deleted after the specified retention period has expired. FTP or CIFS are also valid for this backup if the other IoBroker backup types are set. <br> <br>
 All system settings and device settings from Homkit are saved.
 
+_[Back to top](#top)_
 
 ---
 
@@ -249,6 +253,7 @@ A connection with a local IP address is not possible because it does not contain
 > Example URL: "https://example.com/remote.php/dav/files/username/"<br><br>
 A connection with a local IP address is only possible if the option "Only allow signed certificates" is deactivated.
 
+_[Back to top](#top)_
 
 ---
 
@@ -273,6 +278,7 @@ The storage locations for the individual backups can be freely configured on eac
 In systems with limited RAM, the backup master can automatically start the slave instances for the backup process and then stop them again.<br>
 This option can be configured in the menu.
 
+_[Back to top](#top)_
 
 ---
 
@@ -337,6 +343,7 @@ Syntax: {BackitupInstance.history.html}
 ```
 Syntax: {value: <BackitupInstance>.oneClick.<trigger>; value ==="true" || value === true ? "Text during backup creation" : "Standard text"}
 
+_[Back to top](#top)_
 
 ---
 
@@ -350,6 +357,7 @@ Syntax: {value: <BackitupInstance>.oneClick.<trigger>; value ==="true" || value 
     * Whatsapp
     * Signal
 
+_[Back to top](#top)_
 
 ---
 
@@ -398,6 +406,7 @@ Detailed instructions for restoring with Backup and also for manual restoring ca
     - Execute the command: “reboot“ on the Raspberrymatic to restart the PI
     - Alternatively, the backup can of course also be restored as usual via the web interface.
 
+_[Back to top](#top)_
 
 ---
 
@@ -405,6 +414,7 @@ Detailed instructions for restoring with Backup and also for manual restoring ca
 
 In order to make mistakes, ioBroker.backitup must be set to log level "debug" in the IoBroker rider instances
 
+_[Back to top](#top)_
 
 ---
 
@@ -443,5 +453,6 @@ Here is a list of the problems that have occurred so far and their solutions, if
 
 8. If a Fritzbox is used as a NAS with a firmware > = 7.21, the SMB settings should be set to "3.1.1" in ioBroker.backitup and the "noserverino" option should be activated.
 
+_[Back to top](#top)_
 
 ---
