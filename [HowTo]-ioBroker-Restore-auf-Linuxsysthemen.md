@@ -184,7 +184,7 @@ cd /opt/iobroker
 iobroker restore <Dateiname eures Backups>
 ```
 
-%(#ff0000)[**Hierbei ist aber ganz wichtig, dass ihr nur ein ioBroker Backup mit dieser Methode wiederherstellen könnt. Ein Redis-Backup, Zigbee-Backup, mySql-Backup, oder die History-Daten könnt ihr mit dem Befehl nicht herstellen**.]
+**Hierbei ist aber ganz wichtig, dass ihr nur ein ioBroker Backup mit dieser Methode wiederherstellen könnt. Ein Redis-Backup, Zigbee-Backup, mySql-Backup, oder die History-Daten könnt ihr mit dem Befehl nicht herstellen.**
 
 Hierfür wird ioBroker.backitup benötigt, da diese speziell mit ioBroker.backitup erstellt wurden.
 
