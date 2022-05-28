@@ -1,6 +1,6 @@
 Wie führe ich einen Restore meiner ioBroker Installation auf einem Linux-System richtig durch??
 
-### Vorwort:
+### Vorwort
 Da ich in der letzten Zeit immer wieder feststellen musste, dass sich viele User mit einem Restore sehr schwer tun, möchte ich hier mal eine Schritt für Schritt Anleitung für den Restore nach einem Crash, oder auch nach einem Hardwarewechsel, Systemwechsel oder sonstiges niederschreiben.
 
 Grundsätzlich kann man im Vorfeld aber eines sagen, ein Restore ist bei richtiger Ausführung in wenigen Minuten erledigt und keiner braucht davor Angst haben.
@@ -8,7 +8,11 @@ Grundsätzlich kann man im Vorfeld aber eines sagen, ein Restore ist bei richtig
 Am Ende sind alle Daten wieder da und man hat ein neues System.
 Aber gut fangen wir erstmal mit Grundlagen an, bevor wir tiefer einsteigen.
 
-### Vorbereitung:
+_[Zurück zum Anfang](#top)_
+
+----
+
+### Vorbereitung
 
 Für die Vorbereitung gehe ich erst einmal davon aus, dass ihr bereits eine lauffähige ioBroker Installation habt.
 
@@ -63,7 +67,11 @@ sudo apt-get install htop
 
 Nachdem dies erfolgt ist, kann es zu dem eigentlichen Restore kommen.
 
-### Restore:
+_[Zurück zum Anfang](#top)_
+
+----
+
+### Restore
 
 Hier gibt es auch 2 Möglichkeiten:
 
@@ -140,6 +148,8 @@ Die Liste der abgerufenen Backups würde dann wie hier im Beispiel aussehen.
 
 ![fullListe.JPG](https://forum.iobroker.net/assets/uploads/files/1575362131512-fullliste.jpg) 
 
+_[Zurück zum Anfang](#top)_
+
 *****************************************************************************************************************************************
 
 #### **2. manueller Restore mit den Terminal Befehlen**
@@ -192,7 +202,11 @@ Ihr könnt den Status im Reiter „Log“ verfolgen.
 
 Ihr habt es nun geschafft und euer System neu installiert und alle Einstellungen, Skripte, Visualisierungen usw. wiederhergestellt.
 
-### Fazit:
+_[Zurück zum Anfang](#top)_
+
+----
+
+### Fazit
 Grundsätzlich führen beide Varianten zum gleichen Ergebnis.
 Wer wenig Erfahrungen mit terminal Befehlen hat und sich da unsicher fühlt, der ist mit ioBroker.backitup auf der sicheren Seite.
 
