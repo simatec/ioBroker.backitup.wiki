@@ -82,7 +82,7 @@ Wer da bereits seine Erfahrungen hat, kann dies auch gerne testen, wir bleiben h
 Wenn ihr das ioBroker Backup erfolgreich abgelegt habt, öffnet ihr nun ioBroker.backitup und geht in den Tab „Wiederherstellen“.
 Dort stellt ihr die „Backup-Quelle“ auf Lokal und drückt im Anschluss speichern.
 
-![restoreTab.JPG](/assets/uploads/files/1575301096581-restoretab.jpg) 
+![restoreTab.JPG](https://forum.iobroker.net/assets/uploads/files/1575301096581-restoretab.jpg) 
 
 Wer ALLE seine Adapter nach dem restore automatisch starten lassen möchte, der kann hier noch die Option „Start aller Adapter nach dem Restore“ aktivieren und im Anschluss ebenfalls speichern.
 
@@ -93,28 +93,28 @@ Nach dem speichern können über den Button „Backups abrufen“ die vorhandene
 Nun sollte euer gerade per FTP kopiertes Backup in der Liste unter „iobroker“ auftauchen.
 Dieses könnt ihr nun auswählen.
 
-![restoreListe.JPG](/assets/uploads/files/1575301146928-restoreliste.jpg) 
+![restoreListe.JPG](https://forum.iobroker.net/assets/uploads/files/1575301146928-restoreliste.jpg) 
 
 Nach der Auswahl bekommt ihr einen Hinweis, dass iobroker für den Restore gestoppt und im Anschluss wieder gestartet wird.
 
-![restoreStart.JPG](/assets/uploads/files/1575301175231-restorestart.jpg) 
+![restoreStart.JPG](https://forum.iobroker.net/assets/uploads/files/1575301175231-restorestart.jpg) 
 
 Hier habt ihr den eigentlichen Wiederherstellungsvorgang gestartet.
 
-![restore.JPG](/assets/uploads/files/1575301208033-restore.jpg) 
+![restore.JPG](https://forum.iobroker.net/assets/uploads/files/1575301208033-restore.jpg) 
 
 In eurem Browser öffnet sich nun ein weiterer Tab, in dem ihr den Wiederherstellungsprozess wie auf der Konsole im WebUI von ioBroker.backitup verfolgen könnt.
 
-![restoreWebUI.JPG](/assets/uploads/files/1581768740928-restorewebui.jpg) 
+![restoreWebUI.JPG](https://forum.iobroker.net/assets/uploads/files/1581768740928-restorewebui.jpg) 
 
 Nachdem die Wiederherstellung erfolgreich abgeschlossen wurde, bekommt ihr die Meldung ebenfalls im WebUi des Restores.
 
-![restoreWebUI_finish.JPG](/assets/uploads/files/1581769134712-restorewebui_finish.jpg) 
+![restoreWebUI_finish.JPG](https://forum.iobroker.net/assets/uploads/files/1581769134712-restorewebui_finish.jpg) 
 
 Die Wiederherstellung kann je nach Leistung des Systems und Größe der alten ioBroker Installation etwas Zeit brauchen.
 Im Normalfall sollte der restore nach ca. 10-15 Minuten erledigt und ioBroker automatisch wieder gestartet sein.
 
-![restoreFinish.JPG](/assets/uploads/files/1575301228008-restorefinish.jpg) 
+![restoreFinish.JPG](https://forum.iobroker.net/assets/uploads/files/1575301228008-restorefinish.jpg) 
 
 In ganz seltenen Fällen kommt es vor, dass ioBroker nicht automatisch nach Restore startet.
 Falls dies der Fall ist, könnt ihr den iobroker manuell mit folgende Befehl über die Konsole starten.
@@ -138,7 +138,7 @@ Ihr könnt die Redis-Datenbank, die Zigbee-Datenbank, die mySql-Datenbank und eu
 
 Die Liste der abgerufenen Backups würde dann wie hier im Beispiel aussehen.
 
-![fullListe.JPG](/assets/uploads/files/1575362131512-fullliste.jpg) 
+![fullListe.JPG](https://forum.iobroker.net/assets/uploads/files/1575362131512-fullliste.jpg) 
 
 *****************************************************************************************************************************************
 
