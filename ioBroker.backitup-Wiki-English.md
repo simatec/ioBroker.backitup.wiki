@@ -15,6 +15,15 @@
   
 [![paypal](https://www.paypalobjects.com/en_US/DK/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=Q4EEXQ6U96ZTQ&source=url)
 
+
+**************************************************************************************************************
+
+## Disclaimer
+**ioBroker.backitup is backup plugin only for the smart home software ioBroker.**<br>
+**Is it not affiliated with or endorsed by [Nero BackItUp](https://www.nero.com/deu/products/nero-backitup/?vlang=en) (a Tool backup under Windows-Systems).**
+
+**This personal project ioBroker.backitup is maintained in spare time and has no business goal.**
+
 **************************************************************************************************************
 
 
