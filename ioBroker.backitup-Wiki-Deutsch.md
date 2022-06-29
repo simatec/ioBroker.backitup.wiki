@@ -10,6 +10,12 @@
 [![License](https://img.shields.io/github/license/simatec/ioBroker.backitup?style=flat)](https://github.com/simatec/ioBroker.backitup/blob/master/LICENSE)
 [![Donate](https://img.shields.io/badge/paypal-donate%20|%20spenden-blue.svg)](https://paypal.me/mk1676)
 
+**************************************************************************************************************
+
+**Wenn Ihnen ioBroker.backitup gefällt, denken Sie bitte über eine Spende nach:**
+  
+[![paypal](https://www.paypalobjects.com/en_US/DK/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=Q4EEXQ6U96ZTQ&source=url)
+
 
 **************************************************************************************************************
 
@@ -19,12 +25,6 @@
 
 **************************************************************************************************************
 
-
-**Wenn Ihnen ioBroker.backitup gefällt, denken Sie bitte über eine Spende nach:**
-  
-[![paypal](https://www.paypalobjects.com/en_US/DK/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=Q4EEXQ6U96ZTQ&source=url)
-
-**************************************************************************************************************
 
 # Grundlegendes
 ioBroker.backitup ist eine Backuplösung, mit der das zyklische Sichern einer IoBroker-Installation sowie einer Homematic CCU möglich ist.
