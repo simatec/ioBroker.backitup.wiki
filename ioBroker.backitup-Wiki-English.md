@@ -407,7 +407,7 @@ If you prefer to restore your backups manually, you should do the following:
     - After the restore an `iobroker upload all` is necessary
 
 
-Detailed instructions for restoring with Backup and also for manual restoring can be found [here] (https://github.com/simatec/ioBroker.backitup/wiki/%5BHowTo%5D-Restore-auf-Linux-Distributionen).
+Detailed instructions for restoring with Backup and also for manual restoring can be found [here](https://github.com/simatec/ioBroker.backitup/wiki/%5BHowTo%5D-Restore-auf-Linux-Distributionen).
 
 **The CCU backup must still be restored via the CCU's web interface.**
 
