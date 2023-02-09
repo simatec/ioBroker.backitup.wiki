@@ -249,11 +249,6 @@ ioBroker greift nur auf die definierte Bereiche.<br><br>
 Keine Tokens oder Anwenderdaten werden in der Cloud gespeichert.
 
 
-## Onedrive
-Um die Sicherung in der Onedrive zu nutzen, muss man einen Access Token holen. Das kann man auf der Konfigurationsseite von ioBroker.backitup machen.<br>
-ioBroker greift nur auf die definierte Bereiche.<br><br>
-Keine Tokens oder Anwenderdaten werden in der Cloud gespeichert.
-
 Wer seine eigene Dropbox API App erzeugen möchte, kann dies in den Einstellungen von ioBroker.backitup auswählen und muss im Anschluss folgende Schritte durchführen.
  
 > Hinweis: Eigene Apps haben nur noch einen "short_live" Token, welcher lediglich 4 Stunden Gültigkeit hat. Wir empfehlen, die iobroker Standard App zu verwenden.
@@ -271,6 +266,11 @@ In deiner Dropbox gibt es nun einen neuen Ordner mit dem Namen "Apps"
 ## Google Drive
 Um die Sicherung in der Google Drive zu nutzen, muss man sich Access einen Token holen. Das kann man auf der Konfigurationsseite machen.<br>
 ioBroker greift nur auf die definierten Bereiche. Den Code für oAuth kann man [hier](https://github.com/simatec/ioBroker.backitup/blob/master/docs/oAuthService.js) ansehen.<br><br>
+Keine Tokens oder Anwenderdaten werden in der Cloud gespeichert.
+
+## Onedrive
+Um die Sicherung in der Onedrive zu nutzen, muss man einen Access Token holen. Das kann man auf der Konfigurationsseite von ioBroker.backitup machen.<br>
+ioBroker greift nur auf die definierte Bereiche.<br><br>
 Keine Tokens oder Anwenderdaten werden in der Cloud gespeichert.
 
 ## WebDAV
