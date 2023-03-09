@@ -1,4 +1,3 @@
-# Diverse Anleitungen für ioBroker.backitup
 
 ## Konfiguration von ioBroker.backitup sichern
 Um bei der Einrichtung eines neuen Systems den Restore auszuführen, ist es meist wichtig, den ioBroker.backitup Adapter im Vorfeld zu konfigurieren.
