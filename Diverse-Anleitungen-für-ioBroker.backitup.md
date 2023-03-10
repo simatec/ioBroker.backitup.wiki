@@ -29,6 +29,7 @@ In der aktuellen grafischen Oberfläche lässt sich dieses Token nicht mehr anze
 Dazu wie folgt vorgehen:
 
 1)  Wenn in der infllux Oberfläche bereits ein all-access API Token erstellt wurde, dann weiter mit Schritt 3
+
 2)  Ein neues all-access API Token im GUI erstellen
 
     ![influx-1](https://user-images.githubusercontent.com/39792461/224361203-7932e815-d8d4-4abb-ad7f-544f46b61e1d.png)
@@ -39,9 +40,11 @@ Dazu wie folgt vorgehen:
 
     Achtung, der Copy Button funktioniert nicht immer. Also evtl ctrl-C oder rechts-Klick-Kopieren nutzen
    
-1)  Ausgabe der vorhandenen Tokens
+3)  Ausgabe der vorhandenen Tokens
+
    `influx auth list -t <TOKEN> --json`
-2) Das erste gelistete Token ist das Operator-Token. 
+
+4) Das erste gelistete Token ist das Operator-Token. 
    Beispiel  
 ```
 {
@@ -99,14 +102,16 @@ Dazu wie folgt vorgehen:
     ]
 }
 ```
-5) Wenn es keinen solchen Eintrag gibt, dann wurde das Operator-Token gelöscht. Auch das kann repariert werden. Hier ist ein Link zu einem Artikel [Link](https://www.rajchert.net/?p=1026)
+5) Wenn es keinen solchen Eintrag gibt, dann wurde das Operator-Token gelöscht. Auch das kann repariert werden.
+   Hier ist ein Link zu einem Artikel [Link](https://www.rajchert.net/?p=1026)
+
 6) Testen mit
    ```
    influx backup --bucket <iobroker-bucket> --host http://<ip-influx-server>:8086 -t <Operator-Token> "/tmp/influx-test"   
    ```
    Wenn das sauber durchläuft funktioniert das Backup und das Verzeichnis /tmp/influx-test kann gelöscht werden
    
-4) Das Operator-Token  in den ioBroker.backitup Adapter Einstellungen eintragen.
+7) Das Operator-Token  in den ioBroker.backitup Adapter Einstellungen eintragen.
 
 ----------------------------------------------------------------------------------------------------------------
 
