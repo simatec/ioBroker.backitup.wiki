@@ -30,12 +30,14 @@ Dazu wie folgt vorgehen:
 
 1)  Wenn in der infllux Oberfläche bereits ein all-access API Token erstellt wurde, dann weiter mit Schritt 3
 2)  Ein neues all-access API Token im GUI erstellen
+
     ![influx-1](https://user-images.githubusercontent.com/39792461/224361203-7932e815-d8d4-4abb-ad7f-544f46b61e1d.png)
 
-    
-   Token kopieren
-   ![influx-2](https://user-images.githubusercontent.com/39792461/224361519-6b8188c4-cc29-46a0-8ee0-c2b4b0f260df.png)
-   Achtung, der Copy Button funktioniert nicht immer. Also evtl ctrl-C oder rechts-Klick-Kopieren nutzen
+    Token kopieren
+
+    ![influx-2](https://user-images.githubusercontent.com/39792461/224361519-6b8188c4-cc29-46a0-8ee0-c2b4b0f260df.png)
+
+    Achtung, der Copy Button funktioniert nicht immer. Also evtl ctrl-C oder rechts-Klick-Kopieren nutzen
    
 1)  Ausgabe der vorhandenen Tokens
    `influx auth list -t <TOKEN> --json`
