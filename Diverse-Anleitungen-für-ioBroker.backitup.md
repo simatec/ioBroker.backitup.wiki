@@ -23,8 +23,9 @@ In den Einstellungen des ioBroker.backitup-Adapters stellt man folgendes ein:
 
 Den Pfad zum freigegebenen Verzeichnis in der letzten Zeile muss man noch mit der Datenträgerbezeichnug ergänzen. Diese kann man u. a. hier finden: http://fritz.box/#usbOv
 
+_[Zurück zum Anfang](#top)_
 
-----------------------------------------------------------------------------------------------------------------
+---
 
 
 ## Externe Datenbanken im Docker Container sichern.
@@ -36,7 +37,9 @@ Diese sollte wie folgt aussehen:
 Diese Variable aktiviert die Sicherung externer Datenbanken im ioBroker.backitup Adapter und kann "true" oder "false" sein.
 
 
-----------------------------------------------------------------------------------------------------------------
+_[Zurück zum Anfang](#top)_
+
+---
 
 
 ## Konfiguration von ioBroker.backitup sichern
@@ -49,8 +52,9 @@ Das sichern und laden der Konfiguration erfolgt im Menü des Adapters über die 
 Des Weiteren besteht im Tab-Menü des Adapters die Möglichkeit über den Button "KONFIGURATION SICHERN"
 
 
-----------------------------------------------------------------------------------------------------------------
+_[Zurück zum Anfang](#top)_
 
+---
 
 ## Token für InfluxDB 2.x Backup richtig erstellen
 
@@ -147,6 +151,8 @@ Dazu wie folgt vorgehen:
 7) Das Operator-Token  in den ioBroker.backitup Adapter Einstellungen eintragen.
 
 
-----------------------------------------------------------------------------------------------------------------
+_[Zurück zum Anfang](#top)_
+
+---
 
 
