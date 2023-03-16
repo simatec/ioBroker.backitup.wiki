@@ -476,7 +476,7 @@ Here is a list of the problems that have occurred so far and their solutions, if
 2. If the CIFS mount with IP address is not possible, the host name of the NAS should be used
 3. If you use a password with special characters for the cifs-mount, users have found that the password must then be stored in the config with quotation marks.
 4. According to some users, cifs-mount cannot handle very long passwords. If the mount doesn't work, shorten the password a little (12 characters work for me).
-5. If the adapter cannot be installed, check your versions of node and nodejs. The adapter does not support versions <Node 8.
+5. If the adapter cannot be installed, check your versions of node and nodejs. The adapter does not support versions <Node 14.
 6. If your iobroker system was installed with the new installer script, it may happen that you do not have all rights for the new user iobroker.
     Unfortunately, this also applies to ioBroker.backitup , as ioBroker.backitup uses some system-relevant commands.
 
