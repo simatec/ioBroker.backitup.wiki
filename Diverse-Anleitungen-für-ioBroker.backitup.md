@@ -47,6 +47,7 @@ _[Zurück zum Anfang](#top)_
 **Vorwort**
 
 Der im Folgenden beschriebene Restore einer InfluxdB zeigt das Vorgehen für ein neu installierten ioBroker, wie z.B. bei Hardwareumzug einer nativen Installation.
+
 Dabei steht eine größtmöglich Nutzung der aktuellen ioBroker.backitup GUI im Vordergrund (Alternativen über die Kommandozeile sind hier nicht beschrieben). 
 
 **Voraussetzung**
@@ -64,13 +65,14 @@ Durch das ioBroker-Restore befinden sich nicht mehr nutzbare Token in der Influx
 
 Man beginnt nun mit der Installation von InfluxdB2 auf dem System nach allg. bekannten Weg.
  
-Bei der Neuinstallation ist kein Bucket neu anzulegen bzw. mindestens ein neuer Bucketname zu wählen.(ioBroker.backitup löscht/ergänzt/überschreibt etc. aktuell **kein** Bucket mit identischem Namen beim Restore.
+Bei der Neuinstallation ist kein Bucket neu anzulegen bzw. mindestens ein neuer Bucketname zu wählen.
+ioBroker.backitup löscht/ergänzt/überschreibt etc. aktuell **kein** Bucket mit identischem Namen beim Restore.
 
 In der Access-Verwaltung von Influxdb2 ist ein Token für den Zugriff von ioBroker anzulegen und diesen in die InfluxdB-Instanz einzutragen.
 
 Nun benötigen wir für den ioBroker.backitup Adapter den neuen Admin-Token, welcher z.B. über die Linux-Kommandozeile durch 
 
-    `influx auth list -t <ein all access token>`
+`influx auth list -t <ein all access token>`
 
 über den ersten Eintrag der Ausgabe eingesehen werden kann. (Hinweis: Beim Kopieren in die Instanz-Settings auf Zeilenumbrüche etc. achten!).
 
