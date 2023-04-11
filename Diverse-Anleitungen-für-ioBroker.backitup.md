@@ -45,10 +45,12 @@ _[Zurück zum Anfang](#top)_
 ## InfluxDB2 Restore
 
 **Vorwort**
+
 Der im Folgenden beschriebene Restore einer InfluxdB zeigt das Vorgehen für ein neu installierten ioBroker, wie z.B. bei Hardwareumzug einer nativen Installation.
 Dabei steht eine größtmöglich Nutzung der aktuellen ioBroker.backitup GUI im Vordergrund (Alternativen über die Kommandozeile sind hier nicht beschrieben). 
 
 **Voraussetzung**
+
 Ein funktionales Grundsystem bestehend aus ioBroker inkl. ioBroker.backitup wie es z.B. nach einer Neuinstallation vorliegt. 
 Funktionale Backup-Files einer versionsgleichen InfluxdB für ein Restore verstehen sich von selbst.
 
@@ -57,7 +59,8 @@ Ein Restore des ioBroker's (ohne InfluxdB) hat mittels ioBroker.backitup bereits
 Die InfluxdB Instanz(en) sind in den Stop-Zustand zu versetzen.
 
 **Restore influxdb2**
-Durch das IOBroker-Restore befinden sich nicht mehr nutzbare Token in der InfluxdB (All-Access) und ioBroker.backitup (Admin) Instanz.
+
+Durch das ioBroker-Restore befinden sich nicht mehr nutzbare Token in der InfluxdB (All-Access) und ioBroker.backitup (Admin) Instanz.
 
 Man beginnt nun mit der Installation von InfluxdB2 auf dem System nach allg. bekannten Weg.
  
@@ -74,6 +77,7 @@ Nun benötigen wir für den ioBroker.backitup Adapter den neuen Admin-Token, wel
 Nun ist ein neuer Access-Token in der InfluxdB-Instanz und ein Admin-Token in ioBroker.backitup eingetragen.
 
 Nun kann ein Restore von ioBroker.backitup der InfluxdB gestartet und durchgeführt werden.
+
 
 Der Log ist zu kontrollieren und die Influx-Instanz(en) können wieder gestartet werden.
 
