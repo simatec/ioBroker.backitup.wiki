@@ -36,7 +36,12 @@ Des Weiteren besteht die Möglichkeit verschiedene optionale Backups wie z.B. SQ
 
 ioBroker.backitup arbeitet sehr eng mit dem js-controller zusammen und erstellt ein iobroker Backup identisch dem CLI Befehl `iobroker backup`.
 
-Es werden hier identisch dem Standard Backup des js-controllers alle States und Objects, sowie die Nutzerdateien wie z.B. VIS gesichert.
+Es werden hier identisch dem Standard ioBroker Backup des js-controllers alle States und Objects, sowie die Nutzerdateien wie z.B. VIS gesichert.
+
+Zusätzlich sichert ioBroker.backitup aber auch noch weitere Optionen wie z.B. InfluxDB, Grafana und Redis.
+Alle verfügbaren Optionen sind hier in der Doku zu finden.
+
+Über den CLI Befehl `iob backup` wird aktuell nur das reine ioBroker Backup ausgeführt.
 
 Auch der Restore ist komplett identisch dem CLI Befehl `iobroker restore <backupname>` des js-controllers.
 
