@@ -29,22 +29,33 @@
 
 
 # Basics
-ioBroker.backitup is a backup solution with which the cyclical backup of an IoBroker installation and a Homematic CCU is possible.
+ioBroker.backitup is a backup solution that enables the cyclic backup of an IoBroker installation as well as a Homematic CCU.
 
-The adapter is suitable for multi-platforms and can be used on Windows and Mac installations in addition to Linux installations.
+The adapter is suitable for multi-platforms and can be used on Linux installations as well as on Windows and Mac installations.
 
-Furthermore, there is the possibility to save various optional backups such as SQL databases, Influx databases and some adapter and device settings.
+Furthermore it is possible to backup different optional backups like SQL databases, Influx databases and some adapter and device settings.
 
 ioBroker.backitup works very closely with the js-controller and creates an iobroker backup identical to the CLI command `iobroker backup`.
 
-All states and objects as well as the user files such as VIS are backed up here identically to the standard backup of the js-controller.
+It backs up all states and objects, as well as user files like VIS, identical to the standard ioBroker backup of the js-controller.
 
-The restore is also completely identical to the CLI command `iobroker restore <backupname>` of the js-controller.
+Additionally ioBroker.backitup backs up other options like InfluxDB, Grafana and Redis.
+All available options can be found here in the documentation.
 
-With a restore, all states, objects and user data are restored by Backup.
-After the restore, your iobroker restarts and from there the js-controller takes over the installation of missing adapters again.
+With the CLI command `iob backup` only the pure ioBroker backup is currently executed.
 
-ioBroker.backitup has no effect whatsoever on the recovery after the iobroker has started. This all happens in the background and the js-controller takes over based on the restored information in the States and Objects.
+
+Also the restore is completely identical to the CLI command `iobroker restore <backupname>` of the js-controller.
+
+A restore will restore all states, objects and user data from ioBroker.backitup.
+After the restore your iobroker will restart and from then on the installation of missing adapters will be done by the js-controller again.
+
+ioBroker.backitup has no influence on the restore after the start of iobroker. This all happens in the background and is done by the js-controller based on the restored information in the states and objects.
+
+In contrast to the CLI command, however, ioBroker.backitup can also perform a restore of the various optinal backups.
+This is not possible via the CLI.
+
+Translated with www.DeepL.com/Translator (free version)
 
 _[Back to top](#top)_
 
