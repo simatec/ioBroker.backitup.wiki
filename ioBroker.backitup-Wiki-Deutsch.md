@@ -43,12 +43,16 @@ Alle verfügbaren Optionen sind hier in der Doku zu finden.
 
 Über den CLI Befehl `iob backup` wird aktuell nur das reine ioBroker Backup ausgeführt.
 
+
 Auch der Restore ist komplett identisch dem CLI Befehl `iobroker restore <backupname>` des js-controllers.
 
 Bei einem Restore werden alle States, Objects und Nutzerdaten von ioBroker.backitup wiederhergestellt.
 Nach dem Restore startet euer iobroker neu und ab da übernimmt die Installation fehlender Adapter dann wieder der js-controller.
 
 ioBroker.backitup hat nach dem Start des iobrokers keinerlei Einfluss auf die Wiederherstellung. Dies passiert alles im Hintergrund und übernimmt der js-controller anhand der wiederhergestellten Informationen in den States und Objects.
+
+Im Gegensatz zu dem CLI Befehl kann aber ioBroker.backitup auch noch einen Restore der verschiedenen optinalen Backups durchführen.
+Dies ist über die CLI nicht möglich.
 
 _[Zurück zum Anfang](#top)_
 
