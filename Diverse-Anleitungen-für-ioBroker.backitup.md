@@ -23,6 +23,7 @@ In den Einstellungen des ioBroker.backitup-Adapters stellt man folgendes ein:
 
 Den Pfad zum freigegebenen Verzeichnis in der letzten Zeile muss man noch mit der Datenträgerbezeichnug ergänzen. Diese kann man u. a. hier finden: http://fritz.box/#usbOv
 
+Danke an Thomas für die Erstellung des Beitrags
 _[Zurück zum Anfang](#top)_
 
 ---
@@ -186,18 +187,16 @@ Dazu wie folgt vorgehen:
     ]
 }
 ```
-5) Wenn es keinen solchen Eintrag gibt, dann wurde das Operator-Token gelöscht. Auch das kann repariert werden.
-   Hier ist ein Link zu einem Artikel [Link](https://www.rajchert.net/?p=1026)
 
-6) Testen mit
+5) Testen mit
    ```
    influx backup --bucket <iobroker-bucket> --host http://<ip-influx-server>:8086 -t <Operator-Token> "/tmp/influx-test"   
    ```
    Wenn das sauber durchläuft funktioniert das Backup und das Verzeichnis /tmp/influx-test kann gelöscht werden
    
-7) Das Operator-Token  in den ioBroker.backitup Adapter Einstellungen eintragen.
+6) Das Operator-Token  in den ioBroker.backitup Adapter Einstellungen eintragen.
 
-
+Danke an @ostfrieseunterwegs für die Erstellung des Beitrags
 _[Zurück zum Anfang](#top)_
 
 ---
