@@ -1,3 +1,6 @@
+# Hier findet ihr eine kleine Sammlung an Tipps und Tricks, den von Usern für User geschrieben ist.
+## Vorschläge und Verbesserungen könnt ihr gerne im [Forum](https://forum.iobroker.net/topic/63694/aufruf-zur-unterst%C3%BCtzung-f%C3%BCr-backitup-wiki?page=1) posten.
+
 ## CIFS SMB Freigaben unter FritzNAS 7 auf einer Fritzbox
 
 Vorab: Es empfiehlt sich das NAS mit einem Linux-Dateisystem zu betreiben, dann fällt schon mal die Übersetzung der unix-Rechte weg. Hier ist allerdings für den Betrieb an der FritzBox ein Tweak für eine frisch mit ext4 formatierte Partition erforderlich:
