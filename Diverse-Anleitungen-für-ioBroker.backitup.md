@@ -28,7 +28,7 @@ In den Einstellungen des ioBroker.backitup-Adapters stellt man folgendes ein:
 
 Den Pfad zum freigegebenen Verzeichnis in der letzten Zeile muss man noch mit der Datenträgerbezeichnug ergänzen. Diese kann man u. a. hier finden: http://fritz.box/#usbOv
 
-Danke an Thomas für die Erstellung des Beitrags
+**Danke an Thomas für die Erstellung des Beitrags**
 
 _[Zurück zum Anfang](#top)_
 
@@ -202,7 +202,7 @@ Dazu wie folgt vorgehen:
    
 6) Das Operator-Token  in den ioBroker.backitup Adapter Einstellungen eintragen.
 
-Danke an @ostfrieseunterwegs für die Erstellung des Beitrags
+**Danke an @ostfrieseunterwegs für die Erstellung des Beitrags**
 
 _[Zurück zum Anfang](#top)_
 
