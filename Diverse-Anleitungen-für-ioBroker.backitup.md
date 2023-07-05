@@ -90,6 +90,8 @@ Nun kann ein Restore von ioBroker.backitup der InfluxdB gestartet und durchgefü
 
 Der Log ist zu kontrollieren und die Influx-Instanz(en) können wieder gestartet werden.
 
+**Danke an @Dieter_P für die Erstellung des Beitrags**
+
 
 _[Zurück zum Anfang](#top)_
 
