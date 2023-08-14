@@ -413,6 +413,7 @@ _[Back to top](#top)_
     * Whatsapp
     * Signal
     * Matrix
+    * Discord
 
 _[Back to top](#top)_
 
