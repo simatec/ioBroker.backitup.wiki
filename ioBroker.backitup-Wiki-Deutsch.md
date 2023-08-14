@@ -411,6 +411,7 @@ _[Zurück zum Anfang](#top)_
    * Whatsapp
    * Signal
    * Matrix
+   * Discord
 
 _[Zurück zum Anfang](#top)_
 
