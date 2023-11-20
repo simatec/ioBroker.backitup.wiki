@@ -79,7 +79,7 @@ In der Access-Verwaltung von Influxdb2 ist ein Token für den Zugriff von ioBrok
 
 Nun benötigen wir für den ioBroker.backitup Adapter den neuen Admin-Token, welcher z.B. über die Linux-Kommandozeile durch 
 
-`influx auth list -t <ein all access token>`
+```influx auth list -t <ein all access token>```
 
 über den ersten Eintrag der Ausgabe eingesehen werden kann. (Hinweis: Beim Kopieren in die Instanz-Settings auf Zeilenumbrüche etc. achten!).
 
@@ -128,11 +128,11 @@ Was benötigen wir dafür?
 
 Als erstes müssen wir den InfluxDB-Server stoppen
 
-`sudo service influxdb stop`
+```sudo service influxdb stop```
 
 Um sicherzustellen, dass der Prozess beendet wurde, sollte der Status überprüft werden.
 
-`sudo service influxdb status`
+```sudo service influxdb status```
 
 Sollte die Datenbank gestoppt sein, könnt ihr weitermachen.
 
