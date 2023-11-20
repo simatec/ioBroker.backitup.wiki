@@ -143,17 +143,18 @@ Sollte die Datenbank gestoppt sein, könnt ihr weitermachen.
 Der eigentliche Befehl zur Wiederherstellung eures Operator-Tokens erfolgt mit folgenden Befehl:
 
 ```
-influxd recovery auth create-operator --org <deine_org> --username <dein_user> --bolt-path /var/lib/influxdb2/influxd.bolt
+sudo influxd recovery auth create-operator --org <deine_org> --username <dein_user> --bolt-path /var/lib/influxdb2/influxd.bolt
 ```
 
 Ist die Wiederherstellung erfolgreich abgeschlossen, erhaltet ihr in der Log-Ausgabe alle Token angezeigt.
-Der letzte Token in der Liste mit der Description `<dein_user>'s Recovery Token`` ist der neuer Operator-Token.
+Der letzte Token in der Liste mit der Description `<dein_user>'s Recovery Token` ist der neuer Operator-Token.
 
 Sollte eine Fehlermeldung wie z.B. `Error: bucket "authorizationsv1": bucket not found` kommen, dann ist der bolt-path nicht korrekt.
 
 
 
-Dies kann passieren, wenn eure Influxdb 2.x Installation aus einer Influxdb 1.x migriert wurde Hier kann der bolt-path abweichen (/var/lib/influxdb/influxd.bolt)
+Dies kann passieren, wenn eure Influxdb 2.x Installation aus einer Influxdb 1.x migriert wurde.
+Hier kann der bolt-path abweichen (/var/lib/influxdb/influxd.bolt)
 
 Solltet ihr nicht genau wissen, wo die Datei "influxd.bolt" sich im System befindet, könnt Ihr mit folgenden Befehl danach suchen.
 
