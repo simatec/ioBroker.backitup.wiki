@@ -128,17 +128,23 @@ Was benötigen wir dafür?
 
 Als erstes müssen wir den InfluxDB-Server stoppen
 
-```sudo service influxdb stop```
+```
+sudo service influxdb stop
+```
 
 Um sicherzustellen, dass der Prozess beendet wurde, sollte der Status überprüft werden.
 
-```sudo service influxdb status```
+```
+sudo service influxdb status
+```
 
 Sollte die Datenbank gestoppt sein, könnt ihr weitermachen.
 
 Der eigentlich Befehl zur Wiederherstellung eures Operator-Tokens erfolgt mit folgenden Befehl
 
-`influxd recovery auth create-operator --org <deine_org> --username <dein_user> --bolt-path /var/lib/influxdb2/influxd.bolt`
+```
+influxd recovery auth create-operator --org <deine_org> --username <dein_user> --bolt-path /var/lib/influxdb2/influxd.bolt
+```
 
 Ist die Wiederherstellung erfolgreich abgeschlossen, erhaltet ihr in der Log-Ausgabe alle Token angezeigt.
 Der letzte Token in der Liste mit der Descrition "<dein_user>'s Recovery Token ist der neuer Operator-Token.
@@ -151,7 +157,9 @@ Dies kann passieren, wenn eure Influxdb 2.x Installation aus einer Influxdb 1.x 
 
 Solltet ihr nicht genau wissen, wo die Datei "influxd.bolt" sich im System befindet, könnt Ihr mit folgenden Befehl danach suchen.
 
-`find / -name influxd.bolt`
+```
+find / -name influxd.bolt
+```
 
 Wenn Ihr den Pfad ermittelt habt, führt den Recoverybefehl erneut aus.
 
@@ -185,7 +193,9 @@ Dazu wie folgt vorgehen:
    
 3)  Ausgabe der vorhandenen Tokens
 
-   `influx auth list -t <TOKEN> --json`
+   ```
+   influx auth list -t <TOKEN> --json
+   ```
 
 4) Das erste gelistete Token ist das Operator-Token. 
    Beispiel  
