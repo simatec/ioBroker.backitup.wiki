@@ -112,6 +112,56 @@ _[Zurück zum Anfang](#top)_
 
 ---
 
+
+## Operator-Token für InfluxDB 2.x wiederherstellen
+
+Der Operator-Token ist für die InfluxDB 2.x extrem wichtig und wird bei der Ersteinrichtung generiert.
+Dieser Token sollte sicher notiert und aufbewahrt werden.
+
+Sollte es aus irgendwelchen Gründen nun passieren, dass man diesen versehentlich gelöscht hat, so kann man diesen mit einigen Befehlen wiederherstellen.
+
+Was benötigen wir dafür?
+
+* Wir benötigen den Namen der Organisation
+* Es wird der Username das Hauptbenutzer (Admin) benötigt
+* Der Bolt-Pfad zur Datei influxd.bolt wird benötigt (Standard: /var/lib/influxdb2/influxd.bolt)
+
+Als erstes müssen wir den InfluxDB-Server stoppen
+
+`sudo service influxdb stop`
+
+Um sicherzustellen, dass der Prozess beendet wurde, sollte der Status überprüft werden.
+
+`sudo service influxdb status`
+
+Sollte die Datenbank gestoppt sein, könnt ihr weitermachen.
+
+Der eigentlich Befehl zur Wiederherstellung eures Operator-Tokens erfolgt mit folgenden Befehl
+
+`influxd recovery auth create-operator --org <deine_org> --username <dein_user> --bolt-path /var/lib/influxdb2/influxd.bolt`
+
+Ist die Wiederherstellung erfolgreich abgeschlossen, erhaltet ihr in der Log-Ausgabe alle Token angezeigt.
+Der letzte Token in der Liste mit der Descrition "<dein_user>'s Recovery Token ist der neuer Operator-Token.
+
+Sollte eine Fehlermeldung wie z.B. `Error: bucket "authorizationsv1": bucket not found` kommen, dann ist der bolt-path nicht korrekt.
+
+
+
+Dies kann passieren, wenn eure Influxdb 2.x Installation aus einer Influxdb 1.x migriert wurde Hier kann der bolt-path abweichen (/var/lib/influxdb/influxd.bolt)
+
+Solltet ihr nicht genau wissen, wo die Datei "influxd.bolt" sich im System befindet, könnt Ihr mit folgenden Befehl danach suchen.
+
+`find / -name influxd.bolt`
+
+Wenn Ihr den Pfad ermittelt habt, führt den Recoverybefehl erneut aus.
+
+Nachdem der Operator-Token nun wiederhergestellt ist, achtet bitte darauf, diesen sorgfältig zu behandeln.
+
+_[Zurück zum Anfang](#top)_
+
+---
+
+
 ## Token für InfluxDB 2.x Backup richtig erstellen
 
 Das Backup einer influxDB v2.x lässt sich nur mit einem Operator-Token (manchmal auch als Master-Token bezeichnet) durchführen.
@@ -195,7 +245,7 @@ Dazu wie folgt vorgehen:
     ]
 }
 ```
-5) Wenn es keinen solchen Eintrag gibt, dann wurde das Operator-Token gelöscht. Auch das kann repariert werden. Hier ist ein Link zu einem Artikel [Link](https://www.rajchert.net/?p=1026)
+5) Wenn es keinen solchen Eintrag gibt, dann wurde das Operator-Token gelöscht. Auch das kann repariert werden. [Hier](#operator-token-für-influxdb-2x-wiederherstellen) findet Ihr eine Anleitung, wie ihr den Token wiederherstellen könnt.
 
 6) Testen mit
    ```
