@@ -77,13 +77,13 @@ ioBroker.backitup löscht/ergänzt/überschreibt etc. aktuell **kein** Bucket mi
 
 In der Access-Verwaltung von Influxdb2 ist ein Token für den Zugriff von ioBroker anzulegen und diesen in die InfluxdB-Instanz einzutragen.
 
-Nun benötigen wir für den ioBroker.backitup Adapter den neuen Admin-Token, welcher z.B. über die Linux-Kommandozeile durch 
+Nun benötigen wir für den ioBroker.backitup Adapter den neuen Operator-Token, welcher z.B. über die Linux-Kommandozeile durch 
 
 ```influx auth list -t <ein all access token>```
 
 über den ersten Eintrag der Ausgabe eingesehen werden kann. (Hinweis: Beim Kopieren in die Instanz-Settings auf Zeilenumbrüche etc. achten!).
 
-Nun ist ein neuer Access-Token in der InfluxdB-Instanz und ein Admin-Token in ioBroker.backitup eingetragen.
+Nun ist ein neuer Operator-Token in der InfluxdB-Instanz und ein Operator-Token in ioBroker.backitup eingetragen.
 
 Nun kann ein Restore von ioBroker.backitup der InfluxdB gestartet und durchgeführt werden.
 
