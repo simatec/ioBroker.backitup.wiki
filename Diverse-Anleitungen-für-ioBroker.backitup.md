@@ -3,6 +3,38 @@ Vorschläge und Verbesserungen könnt ihr gerne im [Forum](https://forum.iobroke
 
 ---
 
+## Adapter Konfiguration von ioBroker.backitup sichern
+
+Um bei der Einrichtung eines neuen Systems den Restore auszuführen, ist es meist wichtig, den ioBroker.backitup Adapter im Vorfeld zu konfigurieren.
+Dafür gibt es eine einfache Möglichkeit.
+
+Man kann sich auf dem alten System die Konfiguration sichern und / oder auch sehr einfach wieder laden.
+
+Das sichern und laden der Konfiguration erfolgt im Menü des Adapters über die Pfeiltasten oben rechts.
+Des Weiteren besteht im Tab-Menü des Adapters die Möglichkeit über den Button `BACKITUP-EINSTELLUNGEN SICHERN`
+
+
+_[Zurück zum Anfang](#top)_
+
+---
+
+
+## Adapter Konfiguration von ioBroker.backitup wiederherstellen
+
+Um bei der Einrichtung eines neuen Systems den Restore auszuführen, ist es wichtig, den ioBroker.backitup Adapter im Vorfeld zu konfigurieren.
+Dafür gibt es eine einfache Möglichkeit.
+
+Man kann sich auf dem alten System die Konfiguration sichern und / oder auch sehr einfach wieder laden.
+
+Das wiederherstellen der Adapterkonfiguration kann ganz einfach über das TAB Menü von ioBroker Backitup erledigt werden.
+Über den Button `BACKITUP-EINSTELLUNGEN WIEDERHERSTELLEN` könnt ihr die Konfiguartionsdatei auswählen und wiederherstellen.
+
+
+_[Zurück zum Anfang](#top)_
+
+---
+
+
 ## CIFS SMB Freigaben unter FritzNAS 7 auf einer Fritzbox
 
 Vorab: Es empfiehlt sich das NAS mit einem Linux-Dateisystem zu betreiben, dann fällt schon mal die Übersetzung der unix-Rechte weg. Hier ist allerdings für den Betrieb an der FritzBox ein Tweak für eine frisch mit ext4 formatierte Partition erforderlich:
@@ -98,27 +130,12 @@ _[Zurück zum Anfang](#top)_
 ---
 
 
-## Konfiguration von ioBroker.backitup sichern
-Um bei der Einrichtung eines neuen Systems den Restore auszuführen, ist es meist wichtig, den ioBroker.backitup Adapter im Vorfeld zu konfigurieren.
-Dafür gibt es eine einfache Möglichkeit.
-
-Man kann sich auf dem alten System die Konfiguration sichern und / oder auch sehr einfach wieder laden.
-
-Das sichern und laden der Konfiguration erfolgt im Menü des Adapters über die Pfeiltasten oben rechts.
-Des Weiteren besteht im Tab-Menü des Adapters die Möglichkeit über den Button "KONFIGURATION SICHERN"
-
-
-_[Zurück zum Anfang](#top)_
-
----
-
-
 ## Operator-Token für InfluxDB 2.x wiederherstellen
 
 Der Operator-Token ist für die InfluxDB 2.x extrem wichtig und wird bei der Ersteinrichtung generiert.
 Dieser Token sollte sicher notiert und aufbewahrt werden.
 
-Sollte es aus irgendwelchen Gründen nun passieren, dass man diesen versehentlich gelöscht hat, so kann man diesen mit einigen Befehlen wiederherstellen.
+Sollte es aus irgendwelchen Gründen nun passieren, dass man den Token versehentlich gelöscht hat, so kann man ihn mit einigen Befehlen wiederherstellen.
 
 Was benötigen wir dafür?
 
@@ -147,7 +164,7 @@ sudo influxd recovery auth create-operator --org <deine_org> --username <dein_us
 ```
 
 Ist die Wiederherstellung erfolgreich abgeschlossen, erhaltet ihr in der Log-Ausgabe alle Token angezeigt.
-Der letzte Token in der Liste mit der Description `<dein_user>'s Recovery Token` ist der neuer Operator-Token.
+Der letzte Token in der Liste mit der Description `<dein_user>'s Recovery Token` ist der neu erstellte Operator-Token.
 
 Sollte eine Fehlermeldung wie z.B. `Error: bucket "authorizationsv1": bucket not found` kommen, dann ist der bolt-path nicht korrekt.
 
@@ -162,7 +179,7 @@ Solltet ihr nicht genau wissen, wo die Datei "influxd.bolt" sich im System befin
 find / -name influxd.bolt
 ```
 
-Wenn Ihr den Pfad ermittelt habt, führt den Recoverybefehl erneut aus.
+Wenn Ihr den Pfad ermittelt habt, führt den Recovery-Befehl erneut aus.
 
 Nachdem der Operator-Token nun wiederhergestellt ist, achtet bitte darauf, diesen sorgfältig zu behandeln.
 
