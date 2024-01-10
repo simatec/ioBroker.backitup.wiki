@@ -3,7 +3,7 @@ Vorschläge und Verbesserungen könnt ihr gerne im [Forum](https://forum.iobroke
 
 ---
 
-## Adapter Konfiguration von ioBroker.backitup sichern
+# Adapter Konfiguration von ioBroker.backitup sichern
 
 Um bei der Einrichtung eines neuen Systems den Restore auszuführen, ist es meist wichtig, den ioBroker.backitup Adapter im Vorfeld zu konfigurieren.
 Dafür gibt es eine einfache Möglichkeit.
@@ -14,12 +14,12 @@ Das sichern und laden der Konfiguration erfolgt im Menü des Adapters über die 
 Des Weiteren besteht im Tab-Menü des Adapters die Möglichkeit über den Button `BACKITUP-EINSTELLUNGEN SICHERN`
 
 
-_[Zurück zum Anfang](#top)_
+_[Zurück zum Anfang](#start-of-content)_
 
 ---
 
 
-## Adapter Konfiguration von ioBroker.backitup wiederherstellen
+# Adapter Konfiguration von ioBroker.backitup wiederherstellen
 
 Um bei der Einrichtung eines neuen Systems den Restore auszuführen, ist es wichtig, den ioBroker.backitup Adapter im Vorfeld zu konfigurieren.
 Dafür gibt es eine einfache Möglichkeit.
@@ -30,12 +30,12 @@ Das wiederherstellen der Adapterkonfiguration kann ganz einfach über das TAB Me
 Über den Button `BACKITUP-EINSTELLUNGEN WIEDERHERSTELLEN` könnt ihr die Konfiguartionsdatei auswählen und wiederherstellen.
 
 
-_[Zurück zum Anfang](#top)_
+_[Zurück zum Anfang](#start-of-content)_
 
 ---
 
 
-## CIFS SMB Freigaben unter FritzNAS 7 auf einer Fritzbox
+# CIFS SMB Freigaben unter FritzNAS 7 auf einer Fritzbox
 
 Vorab: Es empfiehlt sich das NAS mit einem Linux-Dateisystem zu betreiben, dann fällt schon mal die Übersetzung der unix-Rechte weg. Hier ist allerdings für den Betrieb an der FritzBox ein Tweak für eine frisch mit ext4 formatierte Partition erforderlich:
 
@@ -62,12 +62,12 @@ Den Pfad zum freigegebenen Verzeichnis in der letzten Zeile muss man noch mit de
 
 **Danke an Thomas für die Erstellung des Beitrags**
 
-_[Zurück zum Anfang](#top)_
+_[Zurück zum Anfang](#start-of-content)_
 
 ---
 
 
-## Externe Datenbanken im Docker Container sichern.
+# Externe Datenbanken im Docker Container sichern.
 Um externe Datenbanken wie mySql oder influxDB mit ioBroker.Backitup sichern zu können, muss der Container eine Environment Variable(ENV) gesetzt bekommen.
 Diese sollte wie folgt aussehen:
 
@@ -76,12 +76,12 @@ Diese sollte wie folgt aussehen:
 Diese Variable aktiviert die Sicherung externer Datenbanken im ioBroker.backitup Adapter und kann "true" oder "false" sein.
 
 
-_[Zurück zum Anfang](#top)_
+_[Zurück zum Anfang](#start-of-content)_
 
 ---
 
 
-## InfluxDB2 Restore
+# InfluxDB2 Restore
 
 **Vorwort**
 
@@ -125,12 +125,12 @@ Der Log ist zu kontrollieren und die Influx-Instanz(en) können wieder gestartet
 **Danke an @Dieter_P für die Erstellung des Beitrags**
 
 
-_[Zurück zum Anfang](#top)_
+_[Zurück zum Anfang](#start-of-content)_
 
 ---
 
 
-## Operator-Token für InfluxDB 2.x wiederherstellen
+# Operator-Token für InfluxDB 2.x wiederherstellen
 
 Der Operator-Token ist für die InfluxDB 2.x extrem wichtig und wird bei der Ersteinrichtung generiert.
 Dieser Token sollte sicher notiert und aufbewahrt werden.
@@ -183,12 +183,12 @@ Wenn Ihr den Pfad ermittelt habt, führt den Recovery-Befehl erneut aus.
 
 Nachdem der Operator-Token nun wiederhergestellt ist, achtet bitte darauf, diesen sorgfältig zu behandeln.
 
-_[Zurück zum Anfang](#top)_
+_[Zurück zum Anfang](#start-of-content)_
 
 ---
 
 
-## Token für InfluxDB 2.x Backup richtig erstellen
+# Token für InfluxDB 2.x Backup richtig erstellen
 
 Das Backup einer influxDB v2.x lässt sich nur mit einem Operator-Token (manchmal auch als Master-Token bezeichnet) durchführen.
 Dieses wird während der Installation von influxDB erstellt. 
@@ -285,8 +285,6 @@ Dazu wie folgt vorgehen:
 
 **Danke an @ostfrieseunterwegs für die Erstellung des Beitrags**
 
-_[Zurück zum Anfang](#top)_
+_[Zurück zum Anfang](#start-of-content)_
 
 ---
-
-

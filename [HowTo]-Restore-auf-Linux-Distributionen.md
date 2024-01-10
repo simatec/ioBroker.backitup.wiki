@@ -1,6 +1,6 @@
 Wie führe ich einen Restore meiner ioBroker Installation auf einem Linux-System richtig durch??
 
-### Vorwort
+# Vorwort
 Da ich in der letzten Zeit immer wieder feststellen musste, dass sich viele User mit einem Restore sehr schwer tun, möchte ich hier mal eine Schritt für Schritt Anleitung für den Restore nach einem Crash, oder auch nach einem Hardwarewechsel, Systemwechsel oder sonstiges niederschreiben.
 
 Grundsätzlich kann man im Vorfeld aber eines sagen, ein Restore ist bei richtiger Ausführung in wenigen Minuten erledigt und keiner braucht davor Angst haben.
@@ -8,11 +8,11 @@ Grundsätzlich kann man im Vorfeld aber eines sagen, ein Restore ist bei richtig
 Am Ende sind alle Daten wieder da und man hat ein neues System.
 Aber gut fangen wir erstmal mit Grundlagen an, bevor wir tiefer einsteigen.
 
-_[Zurück zum Anfang](#top)_
+_[Zurück zum Anfang](#start-of-content)_
 
 ----
 
-### Vorbereitung
+# Vorbereitung
 
 Für die Vorbereitung gehe ich erst einmal davon aus, dass ihr bereits eine lauffähige ioBroker Installation habt.
 
@@ -40,7 +40,7 @@ Steht hingehen bei beiden Typen "file", wird der Redis Server nicht benötigt.
 
 Solltet ihr keinen Zugriff mehr auf das alte System haben und ihr wisst nicht, was da vorher genau konfiguriert war, dann installiert auf jeden Fall den Redis-Server im Vorfeld.
 
-#### So installiert ihr Redis:
+## So installiert ihr Redis:
 Dafür geht ihr per Putty in das Terminal und führt folgende Befehle aus:
 
 ```
@@ -67,15 +67,15 @@ sudo apt-get install htop
 
 Nachdem dies erfolgt ist, kann es zu dem eigentlichen Restore kommen.
 
-_[Zurück zum Anfang](#top)_
+_[Zurück zum Anfang](#start-of-content)_
 
 ----
 
-### Restore
+# Restore
 
 Hier gibt es auch 2 Möglichkeiten:
 
-#### **1. Automatischer Restore mit ioBroker.backitup**
+## **1. Automatischer Restore mit ioBroker.backitup**
 Wir fangen erst einmal mit der Variante des automatischen Restore mittels [ioBroker.backitup](https://github.com/simatec/ioBroker.ioBroker.backitup/blob/master/README.md) an.
 Hier sind keinerlei Linux Kenntnisse erforderlich, da das Ganze mit der Weboberfläche von Iobroker erfolgt.
 Als erstes müsst ihr euch den Adapter ioBroker.backitup installieren.
@@ -148,11 +148,11 @@ Die Liste der abgerufenen Backups würde dann wie hier im Beispiel aussehen.
 
 ![fullListe.JPG](https://forum.iobroker.net/assets/uploads/files/1575362131512-fullliste.jpg) 
 
-_[Zurück zum Anfang](#top)_
+_[Zurück zum Anfang](#start-of-content)_
 
 *****************************************************************************************************************************************
 
-#### **2. manueller Restore mit den Terminal Befehlen**
+## **2. manueller Restore mit den Terminal Befehlen**
 
 Als erstes müssen wir hier über Putty oder ähnliches ein paar Befehle absetzen
 
@@ -202,11 +202,11 @@ Ihr könnt den Status im Reiter „Log“ verfolgen.
 
 Ihr habt es nun geschafft und euer System neu installiert und alle Einstellungen, Skripte, Visualisierungen usw. wiederhergestellt.
 
-_[Zurück zum Anfang](#top)_
+_[Zurück zum Anfang](#start-of-content)_
 
 ----
 
-### Fazit
+# Fazit
 Grundsätzlich führen beide Varianten zum gleichen Ergebnis.
 Wer wenig Erfahrungen mit terminal Befehlen hat und sich da unsicher fühlt, der ist mit ioBroker.backitup auf der sicheren Seite.
 
@@ -215,4 +215,4 @@ Wer allerdings genau sehen möchte, was gerade auf seinem System passiert, der s
 
 Ich hoffe ich konnte für den einen oder anderen etwas Licht ins Dunkel bringen.
 
-_[Zurück zum Anfang](#top)_
+_[Zurück zum Anfang](#start-of-content)_
