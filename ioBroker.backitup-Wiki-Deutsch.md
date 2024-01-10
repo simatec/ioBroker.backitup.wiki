@@ -48,7 +48,7 @@ ioBroker.backitup hat nach dem Start des iobrokers keinerlei Einfluss auf die Wi
 Im Gegensatz zu dem CLI Befehl kann aber ioBroker.backitup auch noch einen Restore der verschiedenen optinalen Backups durchführen.
 Dies ist über die CLI nicht möglich.
 
-_[Zurück zum Anfang](#top)_
+_[Zurück zum Anfang](#start-of-content)_
 
 ---
 
@@ -76,7 +76,7 @@ _[Zurück zum Anfang](#top)_
     - [Installationsanleitung InfluxDB 2.x](https://docs.influxdata.com/influxdb/v2.1/install/)
     - [Installationsanleitung Influx-CLI für 2.x](https://docs.influxdata.com/influxdb/v2.1/tools/influx-cli/?t=Linux)
 
-_[Zurück zum Anfang](#top)_
+_[Zurück zum Anfang](#start-of-content)_
 
 ---
 
@@ -90,7 +90,7 @@ Dort stehen Informationen zu den erstellten Backups zur Verfügung, es können B
 ![adminTabRestore](./img/backitup_restore.png)
 ![adminTabInfo](./img/backitup_history.png)
 
-_[Zurück zum Anfang](#top)_
+_[Zurück zum Anfang](#anchors-in-markdown)_
 
 ---
 
