@@ -91,7 +91,7 @@ Dort stehen Informationen zu den erstellten Backups zur Verfügung, es können B
 Hier eine kurze Erklärung der Optionen im Tab Menü
 
 | Nr.                   | Beschreibung            |
-|:------------------    |:-------------------:    |
+| ------------- | ------------- |
 | 1. | Informationen zum letzten und nächsten Backup. |
 | 2. | Informationen, wo die Backups gespeichert werden. |
 | 3. | Informationen, welche Backuptypen aktiv sind und gesichert werden. |
