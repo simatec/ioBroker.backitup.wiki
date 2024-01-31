@@ -90,21 +90,21 @@ Dort stehen Informationen zu den erstellten Backups zur Verfügung, es können B
 
 Hier eine kurze Erklärung der Optionen im Tab Menü
 
-Nr. | Beschreibung
----- | ----
-1. | Informationen zum letzten und nächsten Backup.
-2. | Informationen, wo die Backups gespeichert werden.
-3. | Informationen, welche Backuptypen aktiv sind und gesichert werden.
-4. | Ein iobroker Backup manuell starten.
-5. | Ein Homematic Backup manuell starten.
-6. | Öffnet ein neues Fenster und zeigt alle Backups aus dem Verlauf an.
-7. | Mit diesem Button kann man die Settings von ioBroker.backitup sichern. Dies ist bei einem Systemwechsel ein nützliches Hilfsmittel. Die Settings werden im JSON Format ausgegeben.
-8. | In dieser Option wählt man den Speicher, aus dem der Restore ausgeführt werden soll.
-9. | Mit dem Button "Sicherungen abrufen" öffnet sich ein neues Fenster und listet alle vorhanden Backups in dem gewählten Speicher auf.
-10. | Möchte man ein Backup von einem anderen System wiederherstellen, kann die Backupdatei über diesen Button auf das System hochgeladen werden.
-11. | Dieser Button dient dazu, die gespeicherten ioBroker.backitup Settings innerhalb des Adapter wiederherzustellen. Es ist kein Restore des ioBrokers und hier können nur Dateien im JSON Format hochgeladen werden!
-12. | Öffnet ein neuen Tab und zeigt die Dokumentation von ioBroker.backitup an.
-13. | Öffnet ein neuen Tab und zeigt die Readme von ioBroker.backitup an.
+| Nr.                   | Beschreibung            |
+|:------------------    |:-------------------:    |
+| 1. | Informationen zum letzten und nächsten Backup. |
+| 2. | Informationen, wo die Backups gespeichert werden. |
+| 3. | Informationen, welche Backuptypen aktiv sind und gesichert werden. |
+| 4. | Ein iobroker Backup manuell starten. |
+| 5. | Ein Homematic Backup manuell starten. |
+| 6. | Öffnet ein neues Fenster und zeigt alle Backups aus dem Verlauf an. |
+| 7. | Mit diesem Button kann man die Settings von ioBroker.backitup sichern. Dies ist bei einem Systemwechsel ein nützliches Hilfsmittel. Die Settings werden im JSON Format ausgegeben. |
+| 8. | In dieser Option wählt man den Speicher, aus dem der Restore ausgeführt werden soll. |
+| 9. | Mit dem Button "Sicherungen abrufen" öffnet sich ein neues Fenster und listet alle vorhanden Backups in dem gewählten Speicher auf. |
+| 10. | Möchte man ein Backup von einem anderen System wiederherstellen, kann die Backupdatei über diesen Button auf das System hochgeladen werden. |
+| 11. | Dieser Button dient dazu, die gespeicherten ioBroker.backitup Settings innerhalb des Adapter wiederherzustellen. Es ist kein Restore des ioBrokers und hier können nur Dateien im JSON Format hochgeladen werden! |
+| 12. | Öffnet ein neuen Tab und zeigt die Dokumentation von ioBroker.backitup an. |
+| 13. | Öffnet ein neuen Tab und zeigt die Readme von ioBroker.backitup an. |
 
 
 ![adminTabRestore](img/backitup_restore.png)
