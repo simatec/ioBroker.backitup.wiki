@@ -1,4 +1,4 @@
-![Logo](img/backitup.png)
+![Logo](img/backitup.png) # Dokumentation und Anleitung für ioBroker.backitup
 
 ![Number of Installations](http://iobroker.live/badges/backitup-installed.svg)
 ![Number of Installations](http://iobroker.live/badges/backitup-stable.svg)
@@ -12,10 +12,6 @@
 [![](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86)](https://github.com/sponsors/simatec)
 
 **************************************************************************************************************
-
-# Dokumentation und Anleitung für ioBroker.backitup
-
-
 
 ## Unterstütze die Adapterentwicklung
 **Wenn Ihnen ioBroker.backitup gefällt, denken Sie bitte über eine Spende nach:**
