@@ -1,4 +1,5 @@
-![Logo](img/backitup.png) # Dokumentation und Anleitung für ioBroker.backitup
+![Logo](img/backitup.png)
+# Dokumentation und Anleitung für ioBroker.backitup
 
 ![Number of Installations](http://iobroker.live/badges/backitup-installed.svg)
 ![Number of Installations](http://iobroker.live/badges/backitup-stable.svg)
