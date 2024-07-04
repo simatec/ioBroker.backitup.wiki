@@ -126,6 +126,9 @@ Die Bedienung des Restore Tabs sieht wie folgt aus.
 
 ![adminTabInfo](img/backitup_history.png)
 
+![backitupConfig](img/backitup_config.png)
+
+
 _[Zurück zum Anfang](#dokumentation-und-anleitung-für-iobrokerbackitup)_
 
 ---
@@ -503,7 +506,12 @@ Es werden hier identisch dem Standard Backup des js-controllers alle States und 
 Auch der Restore ist komplett identisch dem CLI Befehl des js-controllers.
 
 Bei einem Restore werden alle States, Objects und Nutzerdaten von ioBroker.backitup wiederhergestellt.
+
+![adminByRestore](img/backitup_restore1.png)
+
 Nach dem Restore startet euer ioBroker neu und ab da übernimmt die Installation fehlender Adapter dann wieder der js-controller.
+
+![adminAfterRestore](img/backitup_restore2.png)
 
 ioBroker.backitup hat nach dem Start des iobrokers keinerlei Einfluss auf die Wiederherstellung. Dies  übernimmt der js-controller im Hintergrund anhand der wiederhergestellten Informationen in den States und Objects.
 
@@ -517,8 +525,7 @@ Wer den sichersten Weg wählt und den Restore lokal ausführen möchte, muss die
 Auf Linuxsystemen befindet sich dieser Ordner unter folgenden Pfad: `/opt/iobroker/backups`
 
 Bei den Backuptypen "ioBroker" und "redis" wird beim Restore der ioBroker gestoppt und im Anschluss automatisch wieder gestartet.<br>
-Nach dem Stop des iobrokers öffnet sich ein neuer Browser-Tab, in dem der Verlauf des Restores zu sehen ist.<br><br>
-***Falls dieser Tab nicht öffnet, müssen die Browser-Einstellungen für Popups blockieren kontrolliert werden.***<br><br>
+
 
 **Bei allen anderen Backuptypen wird ioBroker nicht gestoppt. Hier werden lediglich die betroffnenen Adapter kurzzeitig gestoppt.**<br><br>
 
